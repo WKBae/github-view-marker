@@ -1,0 +1,129 @@
+#github-view-marker-root {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+  position: relative;
+  vertical-align: middle;
+  z-index: 30;
+}
+
+.gvm-button,
+.gvm-form button,
+.gvm-run,
+.gvm-icon-button {
+  border: 1px solid var(--borderColor-default, #d0d7de);
+  background: var(--button-default-bgColor-rest, #f6f8fa);
+  color: var(--fgColor-default, #24292f);
+  border-radius: 6px;
+  font: inherit;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.gvm-button {
+  padding: 3px 8px;
+  font-size: 12px;
+}
+
+.gvm-button:hover,
+.gvm-form button:hover,
+.gvm-run:hover,
+.gvm-icon-button:hover {
+  background: var(--button-default-bgColor-hover, #f3f4f6);
+}
+
+.gvm-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: 340px;
+  padding: 12px;
+  border: 1px solid var(--borderColor-default, #d0d7de);
+  border-radius: 8px;
+  background: var(--bgColor-default, #ffffff);
+  color: var(--fgColor-default, #24292f);
+  box-shadow: var(--shadow-floating-small, 0 8px 24px rgba(140, 149, 159, 0.2));
+}
+
+.gvm-title {
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--fgColor-muted, #57606a);
+}
+
+.gvm-rule-list {
+  display: grid;
+  gap: 6px;
+  max-height: 180px;
+  overflow: auto;
+  margin-bottom: 10px;
+}
+
+.gvm-rule-row {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr) 24px;
+  align-items: center;
+  gap: 6px;
+}
+
+.gvm-rule-row code {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.gvm-icon-button {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+}
+
+.gvm-empty,
+.gvm-status {
+  font-size: 12px;
+  color: var(--fgColor-muted, #57606a);
+}
+
+.gvm-status-error {
+  color: var(--fgColor-danger, #d1242f);
+}
+
+.gvm-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 48px;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.gvm-auto {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: var(--fgColor-default, #24292f);
+}
+
+.gvm-form input {
+  min-width: 0;
+  padding: 4px 8px;
+  border: 1px solid var(--borderColor-default, #d0d7de);
+  border-radius: 6px;
+  background: var(--bgColor-default, #ffffff);
+  color: var(--fgColor-default, #24292f);
+  font: inherit;
+  font-size: 12px;
+}
+
+.gvm-form button,
+.gvm-run {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.gvm-run {
+  width: 100%;
+  margin-bottom: 8px;
+}

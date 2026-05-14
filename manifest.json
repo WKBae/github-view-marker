@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub View Marker",
+  "version": "0.1.0",
+  "description": "Mark GitHub pull request files as viewed when their paths match repository-specific regex rules.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*/*/pull/*/files*",
+        "https://github.com/*/*/pull/*/changes*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
